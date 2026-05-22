@@ -1,0 +1,23 @@
+name: CI/CD Pipeline 
+ 
+on: 
+  push: 
+    branches: 
+      - main 
+ 
+jobs: 
+ 
+  build: 
+ 
+    runs-on: windows-latest 
+ 
+    steps: 
+ 
+      - name: Checkout Code 
+        uses: actions/checkout@v3 
+ 
+      - name: Display Message 
+        run: echo "GitHub Actions Pipeline Running Successfully" 
+ 
+      - name: List Files 
+        run: ls 
